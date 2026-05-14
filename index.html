@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>CMK Technology | Solar, Security &amp; Smart Solutions — Port Harcourt, Nigeria</title>
+<meta name="description" content="CMK Technology delivers premium solar energy systems, CCTV security, smart home automation, and electrical engineering across Port Harcourt and Nigeria. Get a free consultation today."/>
+<meta name="keywords" content="solar installation Nigeria, CCTV security Port Harcourt, smart home automation Nigeria, renewable energy Rivers State, CMK Technology"/>
+<meta name="robots" content="index, follow"/>
+<meta name="author" content="CMK Technology Services And Institute LTD"/>
+<link rel="canonical" href="https://cmktechnology.com.ng/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://cmktechnology.com.ng/"/>
+<meta property="og:title" content="CMK Technology | Solar, Security &amp; Smart Solutions"/>
+<meta property="og:description" content="Premium solar energy systems, CCTV security, smart home automation, and electrical engineering in Port Harcourt, Nigeria."/>
+<meta property="og:image" content="https://cmktechnology.com.ng/images/cmk_logo-removebg-preview.png"/>
+<meta property="og:site_name" content="CMK Technology Services And Institute LTD"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="CMK Technology | Solar &amp; Smart Solutions Nigeria"/>
+<meta name="twitter:description" content="Premium solar energy, CCTV security, smart home automation and electrical engineering in Port Harcourt, Nigeria."/>
+<meta name="twitter:image" content="https://cmktechnology.com.ng/images/cmk_logo-removebg-preview.png"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .glass-morphism {
+            background: rgba(224, 242, 254, 0.75);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(0, 119, 168, 0.15);
+        }
+        .deep-soft-shadow {
+            box-shadow: 0 20px 50px -12px rgba(0, 53, 84, 0.08);
+        }
+        /* ── CMK Animations ── */
+        @keyframes cmkFadeUp {
+            from { opacity: 0; transform: translateY(22px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .cmk-reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                        transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+        .cmk-reveal-scale {
+            opacity: 0;
+            transform: scale(0.97);
+            transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                        transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+        .cmk-visible {
+            opacity: 1 !important;
+            transform: none !important;
+        }
+        .cmk-d1 { transition-delay: 0.1s; }
+        .cmk-d2 { transition-delay: 0.2s; }
+        .cmk-d3 { transition-delay: 0.3s; }
+        .cmk-d4 { transition-delay: 0.4s; }
+        .cmk-nav-scrolled {
+            box-shadow: 0 2px 24px rgba(0, 53, 84, 0.14) !important;
+            background: rgba(238, 247, 251, 0.95) !important;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed-dim": "#7ec8e3",
+                      "on-tertiary-fixed-variant": "#004f56",
+                      "secondary": "#0096c7",
+                      "background": "#eef7fb",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-container": "#001519",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed-dim": "#5bbfe0",
+                      "tertiary-container": "#00808a",
+                      "outline-variant": "#b8d4de",
+                      "surface": "#eef7fb",
+                      "tertiary-fixed": "#b2f0f5",
+                      "on-background": "#001e2e",
+                      "inverse-surface": "#002233",
+                      "surface-container-highest": "#cce3ed",
+                      "on-secondary-container": "#00354a",
+                      "on-primary-fixed": "#001e2e",
+                      "primary-fixed": "#cce8f4",
+                      "outline": "#5a7d8a",
+                      "on-primary-fixed-variant": "#00344d",
+                      "on-error-container": "#93000a",
+                      "on-surface-variant": "#3d5a65",
+                      "surface-container": "#d8ecf5",
+                      "primary": "#003554",
+                      "inverse-on-surface": "#d4eaf5",
+                      "on-secondary-fixed": "#001e2e",
+                      "primary-container": "#004e73",
+                      "surface-bright": "#eef7fb",
+                      "on-surface": "#001e2e",
+                      "secondary-fixed": "#b8e4f5",
+                      "on-tertiary-fixed": "#001519",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed-variant": "#004d6a",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#b8e4f5",
+                      "inverse-primary": "#7ec8e3",
+                      "on-primary-container": "#90d4f0",
+                      "surface-container-high": "#cce5ef",
+                      "error": "#ba1a1a",
+                      "surface-tint": "#0077a8",
+                      "surface-dim": "#c2d8e4",
+                      "on-error": "#ffffff",
+                      "surface-variant": "#dceef7",
+                      "surface-container-low": "#e4f2f9",
+                      "tertiary": "#00636b",
+                      "tertiary-fixed-dim": "#4dd6e0",
+                      "on-primary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max-width": "1280px",
+                      "gutter": "24px",
+                      "margin-mobile": "20px",
+                      "section-gap-mobile": "64px",
+                      "base": "8px",
+                      "section-gap-desktop": "120px"
+              },
+              "fontFamily": {
+                      "headline-lg": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-xl": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "display-lg-mobile": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-lg": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-xl": ["32px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                      "display-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"CMK Technology Services And Institute LTD","url":"https://cmktechnology.com.ng","logo":"https://cmktechnology.com.ng/images/cmk_logo-removebg-preview.png","description":"CMK Technology delivers premium solar energy systems, CCTV security installations, smart home automation, and electrical engineering across Port Harcourt and Nigeria.","address":{"@type":"PostalAddress","addressLocality":"Port Harcourt","addressRegion":"Rivers State","addressCountry":"NG"},"areaServed":"Nigeria","priceRange":"$$","hasOfferCatalog":{"@type":"OfferCatalog","name":"Technology Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Solar Panel Installation"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"CCTV Security Systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Smart Home Automation"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Electrical Engineering"}}]}}</script>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-md border-b border-outline/10 shadow-sm">
+<div class="flex items-center justify-between px-gutter w-full max-w-container-max-width mx-auto h-20">
+<a href="index.html"><img src="images/cmk_logo-removebg-preview.png" alt="CMK Technology" class="h-12 w-auto" style="filter: brightness(0) saturate(100%) invert(35%) sepia(90%) saturate(800%) hue-rotate(185deg) brightness(95%) contrast(105%);"></a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-secondary border-b-2 border-secondary pb-1 font-label-md text-label-md" href="index.html">Home</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="about-us.html">About</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="services.html">Services</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="training.html">Training</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="projects.html">Projects</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="contacts.html">Contact</a>
+</nav>
+<div class="flex items-center gap-2"><a href="contacts.html" class="hidden md:inline-flex bg-primary text-on-primary px-6 py-3 rounded-lg font-label-md text-label-md hover:opacity-90 transition-all active:scale-95">Get Consultation</a>
+<button id="cmk-menu-btn" class="md:hidden flex flex-col justify-center items-center w-10 h-10 rounded-lg hover:bg-surface-container transition-colors gap-1.5" aria-label="Toggle navigation" aria-expanded="false" aria-controls="cmk-mobile-menu"><span class="block w-5 h-0.5 bg-on-surface rounded transition-all duration-300"></span><span class="block w-5 h-0.5 bg-on-surface rounded transition-all duration-300"></span><span class="block w-5 h-0.5 bg-on-surface rounded transition-all duration-300"></span></button>
+</div>
+</div>
+<div id="cmk-mobile-menu" class="md:hidden hidden flex-col bg-surface/97 backdrop-blur-lg border-t border-outline/10 px-4 py-4 gap-1 shadow-xl" aria-hidden="true">
+<a class="flex items-center px-4 py-3 rounded-xl bg-secondary/10 text-secondary font-label-md text-label-md" href="index.html">Home</a>
+<a class="flex items-center px-4 py-3 rounded-xl text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-primary transition-colors" href="about-us.html">About</a>
+<a class="flex items-center px-4 py-3 rounded-xl text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-primary transition-colors" href="services.html">Services</a>
+<a class="flex items-center px-4 py-3 rounded-xl text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-primary transition-colors" href="training.html">Training</a>
+<a class="flex items-center px-4 py-3 rounded-xl text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-primary transition-colors" href="projects.html">Projects</a>
+<a class="flex items-center px-4 py-3 rounded-xl text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-primary transition-colors" href="contacts.html">Contact</a>
+<div class="mt-3 pt-3 border-t border-outline/10"><a href="contacts.html" class="flex items-center justify-center w-full bg-primary text-on-primary px-6 py-3 rounded-xl font-label-md text-label-md hover:opacity-90 transition-all">Get Consultation</a></div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[70vh] md:min-h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Cinematic Solar Installation" class="w-full h-full object-cover" data-alt="A cinematic wide shot of a modern residential estate in Port Harcourt featuring expansive solar panel installations on sleek rooftops. The lighting is warm golden hour, highlighting the reflective surfaces of the panels and the high-end architectural finish. The overall mood is prestigious, sustainable, and technologically advanced, echoing a premium corporate aesthetic with soft bokeh in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7qgfNJDOQd9XgOzcDkbPazPDjN9hmAW9YnQbLoZuL_0y42YzdQ96sxjrZ1UpqrdkP1mK2N0Gfdalt8HuLrmT4p0osFvBrZd5jF4libMPYHQ0hJMY_Tycc57V5-wEpzvMBmD-iYYIwtKNcZ8F962bD92yaNEAiWHbKLDobwmCUT4S-8mc5-GnpOF7Iyl0UwQ9tbNCnfXUR8TmPIBV8osd_18HyGb7oLU2erqbk8bzhgySmzlioFQE4oq90EHgw-qGyNpphRLT2cH8"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 px-gutter max-w-container-max-width mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary/10 text-secondary rounded-full font-label-md">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Nigeria's Leader in Sustainable Tech</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile lg:text-display-lg leading-tight text-primary">
+                        Reliable Solar &amp; <span class="text-secondary">Smart Technology</span> Solutions
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Powering homes, businesses, and institutions with sustainable energy and intelligent security systems tailored for the Nigerian climate.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-md flex items-center gap-2 hover:opacity-90 transition-all">
+                            Get Free Consultation
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-lg font-label-md flex items-center gap-2 hover:opacity-90 transition-all">
+<span class="material-symbols-outlined">chat</span>
+                            Chat on WhatsApp
+                        </button>
+</div>
+<div class="flex flex-wrap gap-4 pt-4">
+<div class="glass-morphism px-4 py-2 rounded-full flex items-center gap-2 font-label-md shadow-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+                            Professional Installers
+                        </div>
+<div class="glass-morphism px-4 py-2 rounded-full flex items-center gap-2 font-label-md shadow-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">school</span>
+                            Certified Training
+                        </div>
+<div class="glass-morphism px-4 py-2 rounded-full flex items-center gap-2 font-label-md shadow-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">support_agent</span>
+                            Reliable Support
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Section -->
+<section class="py-section-gap-desktop bg-surface-container-low">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+<div class="space-y-4">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl">Trusted in Port Harcourt</h2>
+<p class="text-on-surface-variant italic">"Nice customer service and smart installers. Their solar setup changed my business operations completely."</p>
+</div>
+<div class="lg:col-span-2 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="text-center space-y-2">
+<div class="text-display-lg-mobile lg:text-headline-xl font-bold text-primary">250+</div>
+<div class="font-label-md text-on-surface-variant uppercase tracking-wider">Projects</div>
+</div>
+<div class="text-center space-y-2">
+<div class="text-display-lg-mobile lg:text-headline-xl font-bold text-primary">180+</div>
+<div class="font-label-md text-on-surface-variant uppercase tracking-wider">Solar Installs</div>
+</div>
+<div class="text-center space-y-2">
+<div class="text-display-lg-mobile lg:text-headline-xl font-bold text-primary">500+</div>
+<div class="font-label-md text-on-surface-variant uppercase tracking-wider">Clients</div>
+</div>
+<div class="text-center space-y-2">
+<div class="text-display-lg-mobile lg:text-headline-xl font-bold text-primary">1.2k</div>
+<div class="font-label-md text-on-surface-variant uppercase tracking-wider">Students</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Preview -->
+<section class="py-section-gap-desktop">
+<div class="max-w-container-max-width mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<img alt="About CMK Tech" class="rounded-xl deep-soft-shadow w-full aspect-[4/3] object-cover" data-alt="A professional Nigerian engineer in a smart corporate uniform inspecting a complex solar inverter system in a brightly lit, modern industrial setting. The image is crisp with high contrast, using a palette of deep navy and clean white. The engineer's expression conveys focus and expertise, symbolizing integrity and excellence in the tech field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhvJ796rHManU66U9-Oy-tXCzX89fIX2nUI0M47UvzDeGMW5osSGQWdXVXwaP6uiddrQc89GyK4zoqkqb816Ex2QpxQlwlXdCsfleL8-h0g5TqoiHWM_jbsULp2RAJ2QP5AKlZat5T3Z2bmeR5UK0WxYdlZQ8V9UiSvdXbgm6V7X43aZzVNEpx9_InFmv1mh2cDcbzlpJzL8oKAxGkhhwcz8q7ys0rwH_0VUT-NLtoTdI4OEztpvfmgMTbwe5eTRhZFZrRFJktMdQ"/>
+<div class="absolute -bottom-8 -right-8 bg-secondary p-8 rounded-xl text-on-secondary hidden md:block">
+<div class="font-headline-lg">10+ Years</div>
+<div class="font-label-md opacity-80">Technical Excellence</div>
+</div>
+</div>
+<div class="space-y-6">
+<h2 class="font-headline-xl text-headline-xl text-primary">Empowering the Future of Energy &amp; Technology</h2>
+<p class="text-on-surface-variant">CMK Technology Services And Institute LTD is a premier engineering firm dedicated to bridging the energy gap in Nigeria through innovative solar solutions and expert technical education.</p>
+<div class="grid grid-cols-2 gap-6">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined text-secondary">handshake</span>
+                                Integrity
+                            </div>
+<p class="text-body-md text-on-surface-variant">Honesty in every installation and training module.</p>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined text-secondary">lightbulb</span>
+                                Innovation
+                            </div>
+<p class="text-body-md text-on-surface-variant">Cutting-edge smart technology integration.</p>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined text-secondary">verified</span>
+                                Excellence
+                            </div>
+<p class="text-body-md text-on-surface-variant">Superior quality in equipment and service delivery.</p>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined text-secondary">eco</span>
+                                Sustainability
+                            </div>
+<p class="text-body-md text-on-surface-variant">Promoting clean energy for a greener Nigeria.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services -->
+<section class="py-section-gap-desktop bg-surface-container">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="text-center space-y-4 mb-16">
+<h2 class="font-headline-xl text-headline-xl text-primary">Comprehensive Technical Services</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">From renewable energy to high-end security, we provide the backbone for modern Nigerian infrastructure.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1 -->
+<div class="glass-morphism p-8 rounded-xl space-y-6 hover:-translate-y-2 transition-all duration-300 group">
+<div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined text-3xl">solar_power</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg">Solar Solutions</h3>
+<p class="text-on-surface-variant text-body-md">Hybrid, On-grid, and Off-grid systems for uninterrupted power supply.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-md" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+</div>
+<!-- Card 2 -->
+<div class="glass-morphism p-8 rounded-xl space-y-6 hover:-translate-y-2 transition-all duration-300 group">
+<div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined text-3xl">videocam</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg">CCTV Security</h3>
+<p class="text-on-surface-variant text-body-md">Advanced surveillance with remote monitoring and AI-powered detection.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-md" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+</div>
+<!-- Card 3 -->
+<div class="glass-morphism p-8 rounded-xl space-y-6 hover:-translate-y-2 transition-all duration-300 group">
+<div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined text-3xl">home</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg">Smart Home</h3>
+<p class="text-on-surface-variant text-body-md">Automation for lighting, access control, and energy management.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-md" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+</div>
+<!-- Card 4 -->
+<div class="glass-morphism p-8 rounded-xl space-y-6 hover:-translate-y-2 transition-all duration-300 group">
+<div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg">Expert Training</h3>
+<p class="text-on-surface-variant text-body-md">Hands-on certification courses for aspiring tech professionals.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-md" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us / Comparison -->
+<section class="py-section-gap-desktop">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="bg-primary text-on-primary rounded-3xl overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+<div class="lg:w-1/2 p-12 lg:p-20 space-y-8">
+<h2 class="font-headline-xl text-headline-xl">Why CMK is the Preferred Choice</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="bg-secondary p-2 rounded-full h-fit"><span class="material-symbols-outlined text-on-secondary">check</span></div>
+<div>
+<h4 class="font-bold text-lg">Certified Technicians</h4>
+<p class="opacity-70">All installations are led by COREN-certified engineers ensuring safety and standards.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-secondary p-2 rounded-full h-fit"><span class="material-symbols-outlined text-on-secondary">check</span></div>
+<div>
+<h4 class="font-bold text-lg">Affordable Energy</h4>
+<p class="opacity-70">Custom payment plans for households and small businesses to go green easily.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-secondary p-2 rounded-full h-fit"><span class="material-symbols-outlined text-on-secondary">check</span></div>
+<div>
+<h4 class="font-bold text-lg">24/7 Monitoring</h4>
+<p class="opacity-70">Advanced system monitoring ensuring your security and power never fail.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 relative min-h-[400px]">
+<img alt="Comparison Quality" class="w-full h-full object-cover" data-alt="A split screen image showing the comparison between a cluttered, traditional electrical setup and a clean, high-tech solar inverter bank installed by CMK. The lighting is focused and professional, contrasting the outdated technology with modern, efficient green energy hardware. The aesthetic is clean and organized, emphasizing high-end engineering quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDtw368-3grfup1Kp6dXeheW7wX-5bOmM_ueVL-vs2ZczhRHJBAIxevQtlbEB-6svrXquhmPXRqlbe5MYhWAWsu7n06_q-z8X_LtYhQS89NjIZHWrUkv7xi0UIc5FdQZb14sgf3NhthCKdxUQoAjA7XB9Rzja7yJlAUgLH3bn7xKfO3a7XQ-_xEE8tHuv2MgLBZq0ee7hHF8tuF1nSdBhVQHWchOmb6erH5gbL3Y_T8JLUGKeiJ-D1e4rKYaRX2vwmndFf_hSqgLk"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Training Preview -->
+<section class="py-section-gap-desktop bg-surface-container-low">
+<div class="max-w-container-max-width mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1 space-y-8">
+<div class="inline-block px-4 py-1 bg-tertiary-container/20 text-tertiary rounded font-label-md uppercase tracking-widest">Academy</div>
+<h2 class="font-headline-xl text-headline-xl">Start Your Career in Renewable Energy</h2>
+<p class="text-on-surface-variant text-body-lg">Join hundreds of students in our practical-intensive training programs. Gain hands-on experience with real-world solar projects and security installations.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-on-surface"><span class="material-symbols-outlined text-secondary">school</span> Solar Photovoltaic Design &amp; Installation</li>
+<li class="flex items-center gap-3 text-on-surface"><span class="material-symbols-outlined text-secondary">school</span> CCTV &amp; Advanced Surveillance Systems</li>
+<li class="flex items-center gap-3 text-on-surface"><span class="material-symbols-outlined text-secondary">school</span> Inverter Battery Maintenance</li>
+</ul>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-lg font-label-md hover:opacity-90 transition-all">Enroll Today</button>
+</div>
+<div class="order-1 lg:order-2">
+<img alt="Training Workshop" class="rounded-3xl shadow-xl w-full aspect-square object-cover" data-alt="A group of diverse Nigerian students in a professional workshop setting, wearing safety vests and collaborating on a solar panel wiring project. The classroom is modern and well-equipped, filled with natural light that suggests a clean energy atmosphere. The mood is academic yet practical, capturing the focus and excitement of learning high-demand technical skills." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKUVDMbw46Lbetx7anWl3RIXTzpaCuXs-P_lOVBqJ7tqn8EQYksB0sHy60je2gGdjLGT89pcxPvzwo_joh_ighrqFmJkmAzkMSOA2lXcK_p9eK_eNfRhnGEivzSO6zuCo8gANhu6VhUMCGr-hdHKJgsbvJIJmr6_rXgk_IpDVOczIasKzcLKo_aca_0DR2XPIu_HS1wD3iVF-DfWbm9pPbgcdlSV8nUMhQj8-Rb_QCeDPWdjNfjS16HUjNc-2u5BFAQ1WVbQ3_3_k"/>
+</div>
+</div>
+</section>
+<!-- Projects Grid -->
+<section class="py-section-gap-desktop">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="space-y-2">
+<h2 class="font-headline-xl text-headline-xl">Recent Masterpieces</h2>
+<p class="text-on-surface-variant">Proven results across Nigeria's industrial and residential sectors.</p>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-2 w-full md:w-auto">
+<button class="px-6 py-2 bg-primary text-on-primary rounded-full font-label-md whitespace-nowrap">All Projects</button>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full font-label-md whitespace-nowrap">Solar</button>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full font-label-md whitespace-nowrap">CCTV</button>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface-variant rounded-full font-label-md whitespace-nowrap">Industrial</button>
+</div>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden">
+<img alt="Solar Farm Project" class="w-full group-hover:scale-105 transition-transform duration-500" data-alt="A high-angle photo of a large-scale commercial solar farm installation in an urban Nigerian environment. The panels are neatly aligned under a clear blue sky, showing the scale of the engineering project. The image is bright and professional, utilizing the corporate color palette and emphasizing the clean, grid-like precision of CMK's work." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUVsl5A7yW-hNUjU8NRnLuex_jnaXFrXGTrGee5r8zRmqldfBKfrt6lug_s0Atn691iflu92b7P6gF04DBfHF04wI5Iv8ShLh2ORGLYw_1sOWz6hTJCM5oE4PUhs7rlPAiP09qeX2BiDyPkyYcsyTMAnXyzh73RKAjj-x314zM9K-3RKJvDBWrSr-zaCt5jYOeuxISx5pVAtgnTj7T1rWG9KHERy-xR2B4HFPsPKduDqWvYg_nmEmU-P0WJColfWs1j4Cd7FjutSw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6 text-on-primary">
+<p class="font-label-md">Renewable Energy</p>
+<h4 class="font-bold text-xl">50kW Industrial Solar Plant</h4>
+</div>
+</div>
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden">
+<img alt="CCTV Project" class="w-full group-hover:scale-105 transition-transform duration-500" data-alt="A close-up of a modern, sleek CCTV security camera mounted on a high-end commercial building facade. The building has contemporary glass and steel architecture. The lighting is crisp, accentuating the high-tech features of the surveillance hardware. The overall style is sophisticated and reflects premium security standards." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD7EvqkFkjjjwO4L9JTo4vTDaS0Uk_pFcfCDBUj3PD_grwk6Q_s4Tre2a2lKmwszvW-g0d5hSPRXifcyEu9UJHpZHHFOAJBCVfMlfTeGMwrG3nyilQM0wItlKkYSc3-TijMzCB3RLlU2s6Ij-xJcfiiJ-Tcpe-8K5__jnhGSe0xrXPoUNmEJ5G0a72FefRj-CpQTtfm__Lxn_6Jb0P-D055Cdu6pyrIVsOjVdwrng9N5t7ci0bIlk7Aa8grIGfguoOY_V1SxIod80"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6 text-on-primary">
+<p class="font-label-md">Security Systems</p>
+<h4 class="font-bold text-xl">Bank Surveillance Network</h4>
+</div>
+</div>
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden">
+<img alt="Energy Storage" class="w-full group-hover:scale-105 transition-transform duration-500" data-alt="A high-tech battery storage room featuring rows of premium lithium-ion batteries neatly installed on custom racks. The room is immaculate, with cool white lighting and a minimalist design. The aesthetic focus is on modern energy storage technology and professional technical organization, using the brand's primary and secondary colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUNHtVvF0R24jHrmoat8DViPaf-1kgs7RCXzOcbUjqqsAN7QEpgnGHY5Ee-h61jN1l64H2igGi3f0Hqg4MP6EjSr8xwfSOI5MEig4tJRHn-Xl_M65ImBd7qxkff6OJe9S7FJowMUzUm9XSPsdwAvuk2lZmTv4x6HHEE4vGJjwRXedllLnbdK3_fcpl6Ii5fZR3tm1_sTRMCCFAgszGzSTw43_am1BzM0EGWbfw_-QDmqu3xOlEJM8x1VKXWsm2Q1_DjDsWhauXii0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6 text-on-primary">
+<p class="font-label-md">Energy Storage</p>
+<h4 class="font-bold text-xl">Residential Backup System</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap-desktop bg-surface-container">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-xl text-headline-xl">Voice of Our Clients</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface p-8 rounded-2xl shadow-sm space-y-6">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface-variant italic">"CMK's attention to detail is unmatched. Our office hasn't had a blackout since the solar installation 6 months ago."</p>
+<div class="flex items-center gap-4">
+<img alt="Client 1" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7uPMNWV7APnoG-o17AYkJ9KdUVa5EgRxSYqZD3bEz-4lgi5aQTffC-YkHTB_CJ4DcWQd6Pk8AjtU93r6HLZzMXvDRnNc9f1uZ38c33mq-QdIJto91KNa8qthvMeJMRt5b5vYkRmP_JEqEjiLDXix8N7nh6-cauK79ZYsdruGHs5aF0Vn_pQnpgw6Ph2UVhP9ZConWt6L8JOlRPn3OlODjl_c18e07TvZ5-OiIgM3ViZxBXbI_suJhEzpDzSFcu5n30fL9pr9Vsl0"/>
+<div>
+<div class="font-bold">Emeka Nwosu</div>
+<div class="text-sm opacity-60">Director, EN Logistics</div>
+</div>
+</div>
+</div>
+<div class="bg-surface p-8 rounded-2xl shadow-sm space-y-6">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface-variant italic">"The training was transformative. I went from knowing nothing to installing my first 5kVA system independently."</p>
+<div class="flex items-center gap-4">
+<img alt="Client 2" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAL1kin84TyfJ2_HHLFHFKPSJHs5XMHd6msCdxSoOp0qFHAPmmth9Tsw22JJLGcUC2n8JzNev33_uwS83xQr51hzX5Zf_kXsEj5N13D3xmGIIOy2VfZFlpKSlv12HMt5MlPrQde9PCnROYRqzZk0r0_LNMvIzpOGTHSBBtwiWXQ-QEkZyd8VOs0Tbk_TeROLm3Rj2WRdpAqmm7S-nzQaCXFAvXa9N28tM1bqeBEnRQKBfYnPGCJLDRkY17APhTZ24xqMV0gamY358"/>
+<div>
+<div class="font-bold">Amina Bello</div>
+<div class="text-sm opacity-60">Certified Solar Installer</div>
+</div>
+</div>
+</div>
+<div class="bg-surface p-8 rounded-2xl shadow-sm space-y-6">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface-variant italic">"Highly professional smart home setup. Controlling my gates and lights from Lagos while my home is in PH is amazing."</p>
+<div class="flex items-center gap-4">
+<img alt="Client 3" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUwFplP4zhwFpKxZZwCoVXrVmTLgFoBDGmqBtjTqWm4tFFexGKstCl74FrWZcYBzQy1bSVfPTzsTlXvjX5Y9cAqHMcrVCzplrj_8g-F9xIYGf5vlimJYA3_zhPSPyN4dcarx8Wv-kMdReL0xVDuWAwFs9X9NHbHHkqvFYOFDAdY4NREeGcZ3d14r6XyAbS7ushW825Wo1khn2DwKDFTa39BpsNI0aN0J2ORWcfkbcnCP7I9O3zMnYoMminTtDPYozrwF9xiQv-nFY"/>
+<div>
+<div class="font-bold">Engr. Tunde Ade</div>
+<div class="text-sm opacity-60">Homeowner</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap-desktop">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="bg-secondary rounded-3xl p-12 lg:p-20 text-on-secondary text-center space-y-8 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[400px] absolute -right-20 -bottom-40">bolt</span>
+</div>
+<h2 class="font-display-lg text-display-lg-mobile lg:text-display-lg relative z-10">Ready to Power Your Home or Business Smarter?</h2>
+<p class="text-body-lg max-w-2xl mx-auto relative z-10">Schedule a site visit today and get a custom quote for your solar or security needs.</p>
+<div class="flex flex-wrap justify-center gap-6 relative z-10">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-md flex items-center gap-2 hover:bg-opacity-90 transition-all">
+<span class="material-symbols-outlined">call</span>
+                            Call Now
+                        </button>
+<button class="bg-white text-secondary px-8 py-4 rounded-lg font-label-md flex items-center gap-2 hover:bg-opacity-90 transition-all">
+<span class="material-symbols-outlined">chat</span>
+                            WhatsApp Us
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Map -->
+<section class="py-section-gap-desktop">
+<div class="max-w-container-max-width mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div class="space-y-8">
+<h2 class="font-headline-xl text-headline-xl">Visit Our Office</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="bg-surface-container p-3 rounded-lg h-fit"><span class="material-symbols-outlined text-secondary">location_on</span></div>
+<div>
+<h4 class="font-bold">Location</h4>
+<p class="text-on-surface-variant">Under Win Realty Estates, 1st Floor, Mall Flora, SARS Rd, Port Harcourt, Rivers State, Nigeria.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-surface-container p-3 rounded-lg h-fit"><span class="material-symbols-outlined text-secondary">mail</span></div>
+<div>
+<h4 class="font-bold">Email</h4>
+<p class="text-on-surface-variant">info@cmktechnology.com</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-surface-container p-3 rounded-lg h-fit"><span class="material-symbols-outlined text-secondary">schedule</span></div>
+<div>
+<h4 class="font-bold">Business Hours</h4>
+<p class="text-on-surface-variant">Mon - Fri: 8:00 AM - 6:00 PM<br/>Sat: 9:00 AM - 4:00 PM</p>
+</div>
+</div>
+</div>
+<form class="space-y-4 pt-4">
+<input class="w-full p-4 rounded-lg bg-surface border border-outline/20 focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" placeholder="Your Name" type="text"/>
+<input class="w-full p-4 rounded-lg bg-surface border border-outline/20 focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" placeholder="Your Email" type="email"/>
+<textarea class="w-full p-4 rounded-lg bg-surface border border-outline/20 focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" placeholder="Tell us about your project" rows="4"></textarea>
+<button class="bg-primary text-on-primary w-full py-4 rounded-lg font-label-md hover:opacity-95 transition-all">Send Message</button>
+</form>
+</div>
+<div class="rounded-3xl overflow-hidden h-[500px] lg:h-full bg-surface-container-high relative">
+<img alt="Location Map" class="w-full h-full object-cover grayscale opacity-50" data-alt="A stylized, clean map view of Port Harcourt highlighting the SARS Road area. The map is designed with a premium, corporate aesthetic using a light-mode color palette of soft greys and deep navy. An elegant location marker in CMK's emerald green identifies the headquarters at Mall Flora, symbolizing professional accessibility and local presence." data-location="Port Harcourt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzTobz-_xxpSV79HIERx8Auw3TsFXTYoRVaBQgoiLJB6t6cE_o5RGDAAuxUxxz4ZBK5xd7Wk4MfQunOZAdgPO54iWZG_4ewQtWuQnQgSnO5nttDUhMJvDC_0PMSTG2m7UTx2VSpmbbZvlvVHqupgCWPX0wQduBq2WyFcy3okGLOuzdqv0EF-XmREl2AnNh8ZxnCgY4Ayaw1DwoXUwfErtPeQQb6HsiTNAPEfoRnFehtgbWB0LzMwll2Snj-8-sgiWWbFN6IdWvjgg"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-white p-6 rounded-xl shadow-2xl flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-white"><span class="material-symbols-outlined">location_on</span></div>
+<div>
+<div class="font-bold">CMK Technology</div>
+<div class="text-sm opacity-60">Mall Flora, SARS Rd</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap-desktop bg-surface-container-low border-t border-outline/5">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter max-w-container-max-width mx-auto">
+<div class="col-span-1 md:col-span-1 space-y-6">
+<div class="text-headline-xl font-headline-xl font-black text-primary">CMK</div>
+<p class="text-on-surface-variant font-body-md">Nigeria's premier partner for solar engineering, smart security, and technical vocational excellence.</p>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-primary">Quick Links</h4>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Installation Guides</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Alumni Portal</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-primary">Services</h4>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Solar Installation</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">CCTV &amp; Monitoring</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Smart Home Tech</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Technical Training</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-primary">Connect</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center text-primary hover:bg-secondary hover:text-on-secondary transition-all focus:ring-2 focus:ring-secondary" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center text-primary hover:bg-secondary hover:text-on-secondary transition-all focus:ring-2 focus:ring-secondary" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+<a class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center text-primary hover:bg-secondary hover:text-on-secondary transition-all focus:ring-2 focus:ring-secondary" href="#"><span class="material-symbols-outlined">call</span></a>
+</div>
+<div class="pt-4">
+<p class="text-sm text-on-surface-variant">© 2024 CMK Technology Services And Institute LTD. Port Harcourt, Nigeria.</p>
+</div>
+</div>
+</div>
+</footer>
+<script>
+(function () {
+  /* Page Load Fade-In */
+  document.documentElement.style.cssText += 'opacity:0;transition:opacity 0.45s ease;';
+  window.addEventListener('load', function () {
+    document.documentElement.style.opacity = '1';
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    /* Navbar shadow on scroll */
+    var nav = document.querySelector('header') || document.querySelector('nav[class*="fixed"]');
+    if (nav) {
+      window.addEventListener('scroll', function () {
+        nav.classList.toggle('cmk-nav-scrolled', window.scrollY > 20);
+      }, { passive: true });
+    }
+    /* Mobile Menu Toggle */
+    var menuBtn = document.getElementById('cmk-menu-btn');
+    var mobileMenu = document.getElementById('cmk-mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', function () {
+        var isOpen = mobileMenu.classList.contains('flex');
+        if (isOpen) {
+          mobileMenu.classList.remove('flex');
+          mobileMenu.classList.add('hidden');
+          mobileMenu.setAttribute('aria-hidden', 'true');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        } else {
+          mobileMenu.classList.add('flex');
+          mobileMenu.classList.remove('hidden');
+          mobileMenu.setAttribute('aria-hidden', 'false');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        }
+      });
+      document.addEventListener('click', function (e) {
+        if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+          mobileMenu.classList.remove('flex');
+          mobileMenu.classList.add('hidden');
+          mobileMenu.setAttribute('aria-hidden', 'true');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+    /* Scroll Reveal */
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('cmk-visible'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.07, rootMargin: '0px 0px -30px 0px' });
+    /* Section children */
+    document.querySelectorAll('main > section').forEach(function (sec) {
+      Array.from(sec.children).forEach(function (child, i) {
+        var c = child.className || '';
+        if (/absolute|inset-0|z-0|-z-/.test(c)) return;
+        child.classList.add('cmk-reveal');
+        if (i > 0 && i <= 3) child.classList.add('cmk-d' + i);
+        io.observe(child);
+      });
+    });
+    /* Cards */
+    document.querySelectorAll('.glass-card, .glass-morphism').forEach(function (card, i) {
+      if (card.closest('header') || card.closest('nav')) return;
+      card.classList.add('cmk-reveal-scale');
+      if (i % 4) card.classList.add('cmk-d' + (i % 4));
+      io.observe(card);
+    });
+    /* Footer */
+    var footer = document.querySelector('footer > div');
+    if (footer) { footer.classList.add('cmk-reveal'); io.observe(footer); }
+  });
+})();
+</script>
+</body></html>
